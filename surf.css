@@ -1,0 +1,524 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.95);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            padding: 15px 0;
+            
+            box-shadow: 0 2px 10px rgba(246, 94, 89, 0.1);
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 80px;
+            
+        }
+
+        .logo img:hover {
+            transform: scale(1.05);
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background-color: #F65E59;
+            transition: all 0.3s ease;
+        }
+
+        .main-menu {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .main-menu a {
+            text-decoration: none;
+            color: #F4F4F4;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        
+
+        .main-menu a:hover {
+            color: #F65E59;
+        }
+
+        
+
+        /* Landing Section */
+        .landing {
+            background-image: linear-gradient(#00000066, #00000066), url(surf.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center center;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .landing .text h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease;
+        }
+
+        .landing h1 span {
+            color: #F65E59;
+        }
+
+        .landing .text h2 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 50px;
+            color: #F4F4F4;
+            animation: fadeInUp 1.2s ease;
+        }
+
+        .btn {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1.4s ease;
+        }
+
+        .btn a {
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn1 {
+            background-color: #F65E59;
+            color: #fff;
+            border: 2px solid #F65E59;
+            text-decoration: none;
+        }
+
+        .btn1:hover {
+            background-color: transparent;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(246, 94, 89, 0.3);
+        }
+
+        .btn2 {
+            background-color: transparent;
+            color: #F65E59;
+            border: 2px solid #F65E59;
+            text-decoration: none;
+        }
+
+        .btn2:hover {
+            background-color: #F65E59;
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(246, 94, 89, 0.3);
+        }
+
+        /* Section Titles */
+        .main-title {
+            color: #F65E59;
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            margin-bottom: 60px;
+            font-weight: bold;
+            position: relative;
+            display: inline-block;
+        }
+
+        
+
+        /* About Section */
+        .about {
+            width: 100%;
+            min-height: 100vh;
+            background-color: #000;
+            padding: 100px 0;
+        }
+
+        .about .container {
+            padding-left: 60px;
+        }
+
+        .box {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        .main-p {
+            flex: 1;
+            color: #E0E0E0;
+            font-size: 18px;
+            line-height: 1.8;
+            padding-right: 40px;
+        }
+
+        .image {
+            flex: 1;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .image img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Program Section */
+        .program {
+            background-color: #0a0a0a;
+            padding: 100px 0;
+        }
+
+        .program .container {
+            padding-left: 60px;
+        }
+
+        .images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(246, 94, 89, 0.3);
+        }
+
+        .imgcard {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card p {
+            color: #fff;
+            padding: 20px;
+            font-size: 20px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        /* Weather Section */
+        .weather {
+            padding: 100px 0;
+            background-color: #000;
+        }
+
+        .weather .container {
+            padding-left: 60px;
+        }
+
+        .weather-box {
+            margin-left: 200px;
+            background: #ffffff0d;
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px #000000b3;
+            
+            border: 1px solid #ffffff1a;
+            
+            margin-top: 40px;
+            width: 800px;
+            padding-left: 300px;
+
+        }
+
+        .weather-box h1 {
+            margin-bottom: 20px;
+            color: #00bfff;
+            font-size: 32px;
+        }
+
+        .weather-box p {
+            margin: 12px 0;
+            font-size: 20px;
+            color: #f1f1f1;
+        }
+
+        /* Location Section */
+        .localisation {
+            background-color: #0a0a0a;
+            padding: 100px 0;
+        }
+
+        .localisation .container {
+            padding-left: 60px;
+        }
+
+        .map {
+            margin-top: 40px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        /* Footer */
+        .foter {
+            background-color: #0d0d0d;
+            padding: 80px 0 40px;
+        }
+
+        .contact h3 {
+            color: #F65E59;
+            font-size: 32px;
+            margin-bottom: 40px;
+            font-weight: bold;
+        }
+
+        .box-total {
+            display: flex;
+            gap: 60px;
+            align-items: flex-start;
+        }
+
+        form {
+            flex: 1;
+        }
+
+        form .input {
+            display: block;
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 2px solid #333;
+            border-radius: 8px;
+            background-color: #1a1a1a;
+            color: #fff;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+        form .input:focus {
+            outline: none;
+            border-color: #F65E59;
+        }
+
+        form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        form [type="submit"] {
+            background-color: #F65E59;
+            color: #fff;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        form [type="submit"]:hover {
+            background-color: #d94e49;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(246, 94, 89, 0.3);
+        }
+
+        .social {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .social li {
+            list-style: none;
+        }
+
+        .social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background-color: #1a1a1a;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .social a:hover {
+            background-color: #F65E59;
+            transform: translateY(-3px);
+        }
+
+        .social i {
+            font-size: 24px;
+            color: #F65E59;
+            transition: color 0.3s ease;
+        }
+
+        .social a:hover i {
+            color: #fff;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .menu-toggle {
+                display: flex;
+            }
+
+            .main-menu {
+                position: fixed;
+                top: 70px;
+                right: -100%;
+                background-color: rgba(0, 0, 0, 0.98);
+                flex-direction: column;
+                width: 100%;
+                padding: 40px;
+                gap: 30px;
+                transition: right 0.3s ease;
+            }
+
+            .main-menu.active {
+                right: 0;
+            }
+
+            .box {
+                flex-direction: column;
+            }
+
+            .main-p {
+                padding-right: 0;
+            }
+
+            .about .container,
+            .program .container,
+            .weather .container,
+            .localisation .container {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            .box-total {
+                flex-direction: column;
+            }
+
+            .images {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 10px 0;
+            }
+
+            .logo img {
+                width: 60px;
+            }
+
+            .landing {
+                padding: 100px 20px 20px;
+            }
+
+            .about,
+            .program,
+            .weather,
+            .localisation {
+                padding: 60px 0;
+            }
+
+            .main-title {
+                margin-bottom: 40px;
+            }
+
+            .main-title::after {
+                width: 60px;
+            }
+
+            .images {
+                grid-template-columns: 1fr;
+            }
+
+            .map iframe {
+                height: 350px;
+            }
+
+            .foter {
+                padding: 60px 0 30px;
+            }
+        }

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taghazout surf</title>
+    <link rel="stylesheet" href="surf.css">
+    <!-- font awesome link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- Header -->
+    <nav class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <img src="logo-icon@2x.png" alt="Taghazout Surf Logo">
+            </div>
+            
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="main-menu" id="mainMenu">
+                <li><a href="#header" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About Us</a></li>
+                <li><a href="#services" onclick="closeMenu()">Program</a></li>
+                <li><a href="#weather" onclick="closeMenu()">Weather</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Landing Section -->
+    <div class="landing">
+        <div class="text">
+            <h1>Taghazout <span>Surf</span></h1>
+            <h2>Expo 2025</h2>
+            <div class="btn">
+                <a href="#contact" class="btn1">Get Tickets</a>
+                <a href="#about" class="btn2">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="about" id="about">
+        <div class="container">
+            <h2 class="main-title">About Us</h2>
+            <div class="box">
+                <p class="main-p">
+                    Taghazout Surf Expo is an annual event that celebrates the vibrant surf culture of
+                    Taghazout, a picturesque coastal village in Morocco. This expo brings together surf enthusiasts,
+                    professionals, and brands from around the world to showcase the latest in surf gear, apparel,
+                    and accessories. Attendees can expect a variety of activities including surf competitions,
+                    workshops, and exhibitions that highlight the rich heritage and lifestyle associated with
+                    surfing in this beautiful region. The event also serves as a platform for networking and
+                    collaboration within the surfing community, making it a must-attend for anyone passionate about the sport.
+                </p>
+                <div class="image">
+                    <img src="surfboard-image.png" alt="Surfboard">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Program Section -->
+    <div class="program" id="services">
+        <div class="container">
+            <h2 class="main-title">Program</h2>
+            <div class="images">
+                <div class="card">
+                    <img src="image 25.png" alt="Bodyboard Lessons" class="imgcard">
+                    <p>Bodyboard Lessons</p>
+                </div>
+                <div class="card">
+                    <img src="image 30.png" alt="Night Bonfires" class="imgcard">
+                    <p>Night Bonfires</p>
+                </div>
+                <div class="card">
+                    <img src="image 32.png" alt="Beach Party" class="imgcard">
+                    <p>Final Sunset Beach Party</p>
+                </div>
+                <div class="card">
+                    <img src="Rectangle 4.png" alt="Surf Lessons" class="imgcard">
+                    <p>Surf Lessons</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Weather Section -->
+    <div class="weather" id="weather">
+        <div class="container">
+            <h2 class="main-title">Weather</h2>
+            <div class="weather-box">
+                <h1 id="city">Loading...</h1>
+                <p id="temp"></p>
+                <p id="condition"></p>
+                <p id="wind"></p>
+            </div>
+        </div>
+    </div>
+    <script src="weather.js"></script>
+
+    <!-- Location Section -->
+    <div class="localisation">
+        <div class="container">
+            <h2 class="main-title">Location</h2>
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8393.389717327089!2d-9.735775706420904!3d30.546483100000017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdb253cd32b7f3cf%3A0xd5175c00cbbe11fd!2sTaghazout%20Surf%20Expo!5e1!3m2!1sfr!2sma!4v1759398299501!5m2!1sfr!2sma"
+                    allowfullscreen=""
+                    title="Taghazout Surf Expo Location Map">
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="foter" id="contact">
+        <div class="container">
+            <div class="contact">
+                <h3>Contact Us</h3>
+                <div class="box-total">
+                    <form>
+                        <input class="input" type="text" placeholder="Your Name" name="name" required />
+                        <input class="input" type="email" placeholder="Your Email" name="email" required />
+                        <input class="input" type="tel" placeholder="Your Phone" name="mobile" />
+                        <textarea class="input" placeholder="Message" name="message" required></textarea>
+                        <input type="submit" value="Send Message" />
+                    </form>
+                    
+                    <div class="social">
+                        <li>
+                            <a href="#" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" aria-label="Twitter">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </li>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>
